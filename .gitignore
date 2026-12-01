@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env*
+
+# Deployment & tooling
+.vercel
+
+# Logs
+*.log
+
+# OS / backup files
+.DS_Store
+backup/
